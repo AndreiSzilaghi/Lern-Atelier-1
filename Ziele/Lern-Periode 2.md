@@ -85,12 +85,12 @@ Heute habe ich mit meine Gruppe noch die letzten Verbesserungen für unseren Pro
 
 ### Planung 4.12.2026
 
-- [ ] Aufgabe 6953 vom Modul 162 fertig machen
-- [ ] Aufgabe 6944 vom Modul 162 fertig machen
-- [ ] Aufgabe 6954 vom Modul 162 fertig machen
+- [X] Aufgabe 6953 vom Modul 162 fertig machen
+- [X] Aufgabe 6944 vom Modul 162 fertig machen
+- [X] Aufgabe 6954 vom Modul 162 fertig machen
 
 #### Tagesreflexion
-
+Heute habe ich nur für den Modul 162 gearbeitet und habe die Aufgaben 6953, 6944 und 6954 fertig gemacht. Weil ich immer noch hintendran beim 162 bin werde ich noch dieses Wochenende den Rest zuhause machen.
 
 ## Lernperiode Reflexion
 

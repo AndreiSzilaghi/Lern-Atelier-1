@@ -82,6 +82,16 @@ Heute habe ich mit meine Gruppe den Gym-Manager fertig gemacht. Jetzt können wi
 Heute habe ich mit meine Gruppe noch die letzten Verbesserungen für unseren Projekt gemacht und auch noch die Präsentation für die nächste Woche, sodass wir noch während den Wochenende es verbessern können wenn nötig. Ich wurde auch noch mit die Aufgabe 1742 von Modul 162 heute fertig.  
 
 
+
+### Planung 4.12.2026
+
+- [ ] Aufgabe 6953 vom Modul 162 fertig machen
+- [ ] Aufgabe 6944 vom Modul 162 fertig machen
+- [ ] Aufgabe 6954 vom Modul 162 fertig machen
+
+#### Tagesreflexion
+
+
 ## Lernperiode Reflexion
 
 

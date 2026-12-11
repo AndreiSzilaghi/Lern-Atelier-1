@@ -92,6 +92,17 @@ Heute habe ich mit meine Gruppe noch die letzten Verbesserungen für unseren Pro
 #### Tagesreflexion
 Heute habe ich nur für den Modul 162 gearbeitet und habe die Aufgaben 6953, 6944 und 6954 fertig gemacht. Weil ich immer noch hintendran beim 162 bin werde ich noch dieses Wochenende den Rest zuhause machen.
 
+
+
+### Planung 11.12.2026
+
+- [ ] Aufgabe 6955 vom Modul 162 fertig machen
+- [ ] Aufgabe 6961 vom Modul 162 fertig machen
+- [ ] OBA vom Modul 162 anfangen
+
+#### Tagesreflexion
+
+
 ## Lernperiode Reflexion
 
 
